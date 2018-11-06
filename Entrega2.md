@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/xYzBuNg.jpg)
 
+![](https://imgur.com/a/SdRbeFn)
+
 # Diagrama del flujo de estados de usuarios
 
 ![](https://i.imgur.com/J4jjWxT.jpg)
